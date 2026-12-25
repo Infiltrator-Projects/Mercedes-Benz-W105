@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W105 — 219](previewimage.png)
 
+## History
+
+When Mercedes-Benz expanded its Ponton range in 1956, the **219** filled the gap between the four-cylinder 190 and the more expensive 220 S. The badge suggested that only a single digit separated the two six-cylinder cars. A look at the rear doors told a different story.
+
+From the windscreen back, the 219 used the shorter passenger compartment of the four-cylinder Ponton. Ahead of it, Mercedes-Benz added the longer nose needed to house the 2.2-litre straight-six inherited from the 220 a. The result was a six-cylinder saloon with a shorter wheelbase and less rear legroom than the 220 S.
+
+The engine initially delivered 85 PS, rising to 90 PS in 1957. Production ended in 1959 as the new generation of six-cylinder Fintails arrived. The saloon and estate in this collection share the distinctive long bonnet and compact passenger cell of the W105.
+
 ## Installation
 
 1. [Download 900000105.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W105/raw/refs/heads/main/production/900000105.zip).
