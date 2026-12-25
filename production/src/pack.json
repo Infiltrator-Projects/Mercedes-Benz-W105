@@ -1,0 +1,171 @@
+{
+  "id": "900000105",
+  "repo": "Mercedes-Benz-W105",
+  "pack": "W105",
+  "series": 105,
+  "brand": "MB",
+  "mark": "W105",
+  "title": "Mercedes-Benz W105 — 219",
+  "note": "Mercedes-Benz W105 — 219 covers 2 configurations with in-game availability spanning 1957–1959. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W105 — 219 covers 2 configurations with in-game availability spanning 1957–1959. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "w105_219": {
+      "name": "Mercedes-Benz 219 (W105)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 219 (W105)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 148",
+        "$MOVEMENT_POWER_KW 66",
+        "$MOVEMENT_EMPTY_WEIGHT 1.290",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 148,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        29.6,
+        62.16,
+        103.6,
+        148.0
+      ],
+      "source": {
+        "main": "aea73575e789025c87dd8684",
+        "lod1": "1045a4eded079c9391767873"
+      }
+    },
+    "w105_219_estate": {
+      "name": "Mercedes-Benz 219 (W105) - Estate",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 219 (W105) - Estate\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 140",
+        "$MOVEMENT_POWER_KW 66",
+        "$MOVEMENT_EMPTY_WEIGHT 1.390",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 140,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        20.956,
+        54.165,
+        94.398,
+        140
+      ],
+      "source": {
+        "main": "5e71ddcaa91a6989f8c8889d",
+        "lod1": "b67340198002e709393e24f1"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
