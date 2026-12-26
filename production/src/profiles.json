@@ -1,0 +1,38 @@
+{
+  "kind": "car",
+  "map": {
+    "w105_219": "x105",
+    "w105_219_estate": "x105"
+  },
+  "profiles": {
+    "x105": {
+      "side": [
+        88,
+        80,
+        49,
+        77,
+        55,
+        57,
+        98,
+        54,
+        105,
+        43,
+        111,
+        41,
+        150,
+        41,
+        157,
+        44,
+        169,
+        57,
+        190,
+        60,
+        195,
+        76
+      ],
+      "references": [
+        "https://analyticauto.com/all/mercedes-benz/ponton/mercedes-benz-w105-sedan"
+      ]
+    }
+  }
+}

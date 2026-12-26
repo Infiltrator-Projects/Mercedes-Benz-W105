@@ -14,8 +14,8 @@ The engine initially delivered 85 PS, rising to 90 PS in 1957. Production ended 
 
 ## Installation
 
-1. [Download 900000105.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W105/raw/refs/heads/main/production/900000105.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000105.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W105/raw/refs/heads/main/production/900000105.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000105/workshopconfig.ini`.
 
 ## Vehicles
